@@ -33,7 +33,7 @@ My website, [stephenanfield.com](https://stephenanfield.com/), is my workshop.
 
 - **Website:** [stephenanfield.com](https://stephenanfield.com/)
 - **Notes:** [Stephen's Notes](https://stephenanfield.com/notes/)
-- **Social:** [Threads](https://www.threads.com/@stephen.anfield) / [Bluesky](https://bsky.app/profile/stephenanfield.com) / [Medium](https://medium.com/@stephenanfield) / [Facebook](https://www.facebook.com/stephenanfield) / [Medium](https://medium.com/@stephenanfield)
+- **Social:** [Threads](https://www.threads.com/@stephen.anfield) / [Bluesky](https://bsky.app/profile/stephenanfield.com) / [Medium](https://medium.com/@stephenanfield) / [Facebook](https://www.facebook.com/stephenanfield) / [Mastodon](https://mastodon.social/@stephen_anfield)
 
 Grits-fed, purpose-led. 🧡
 
