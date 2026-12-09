@@ -6,7 +6,7 @@ Full disclosure: I'm not a developer. I'm a public health and social work person
 
 ## What I'm tinkering with
 
-My website, [wilfredstephenanfield.com](https://wilfredstephenanfield.com/), is my workshop.
+My website, [stephenanfield.com](https://stephenanfield.com/), is my workshop.
 
 - **Accessible on purpose.** Designed for WCAG AAA, with at least 7:1 text contrast in all nine color themes.
 - **Readable offline.** On a first visit, my notes save to your device, so people with little or no internet can keep reading.
@@ -31,9 +31,9 @@ My website, [wilfredstephenanfield.com](https://wilfredstephenanfield.com/), is 
 
 ## Find me
 
-- **Website:** [wilfredstephenanfield.com](https://wilfredstephenanfield.com/)
-- **Notes:** [Stephen's Notes](https://wilfredstephenanfield.com/notes/)
-- **Social:** [LinkedIn](https://www.linkedin.com/in/wilfredstephenanfield) / [Threads](https://www.threads.com/@wilfredstephenanfield) / [Bluesky](https://bsky.app/profile/wilfredstephenanfield.com) / [Mastodon](https://me.dm/@wilfredstephenanfield) / [Medium](https://medium.com/@wilfredstephenanfield)
+- **Website:** [stephenanfield.com](https://stephenanfield.com/)
+- **Notes:** [Stephen's Notes](https://stephenanfield.com/notes/)
+- **Social:** [Threads](https://www.threads.com/@stephen.anfield) / [Bluesky](https://bsky.app/profile/stephenanfield.com) / [Medium](https://medium.com/@stephenanfield) / [Facebook](https://www.facebook.com/stephenanfield) / [Medium](https://medium.com/@stephenanfield)
 
 Grits-fed, purpose-led. 🧡
 
