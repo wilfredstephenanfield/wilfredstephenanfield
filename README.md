@@ -1,4 +1,4 @@
-# Hey y'all, I'm Wilfred Stephen Anfield (most folks just call me Stephen)
+# Hey y'all, I'm Stephen Anfield.
 
 I'm a **curious neighbor and digital tinkerer** in Washington, D.C., co-designing spaces where everyone belongs.
 
